@@ -58,4 +58,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/bobkim938/LeetHub/tree/master/0022-generate-parentheses) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/bobkim938/LeetHub/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
